@@ -1,0 +1,33 @@
+﻿# Build results
+[Dd]ebug/
+[Rr]elease/
+[Bb]in/
+[Oo]bj/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Visual Studio
+.vs/
+*.rsuser
+
+# NuGet
+*.nupkg
+packages/
+!default.props
+*.lock.json
+project.lock.json
+
+# Environment variables
+.env
+*.env
+.env.*
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Rider/ReSharper
+.idea/
+*.DotSettings.user
